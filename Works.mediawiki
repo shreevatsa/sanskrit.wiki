@@ -1,0 +1,55 @@
+== Primary works ==
+
+The oldest and canonical work is Piṅgala's '''Chandaḥśāstra'''. It is written in sūtra style; later works are in verse and condense some parts of it and expand others.
+
+Some more works that apparently deal with metre:
+
+* Chapters 14, 15, 32 of Bharata's ''Nāṭyaśāstra''
+* Chapters 328–335 of ''Agni-purāṇa''
+
+The main four works of the classical period:
+
+# ''Śrutabodha'' attributed to Kālidāsa (2nd century CE?)
+# ''Suvṛttatilaka'' of Kṣemendra (11th century)
+# ''Chandomañjarī'' of Gaṅgādāsa (12th century)
+# ''Vṛttaratnākara'' of Kedārabhaṭṭa (15th century)
+
+Less important works
+* Chanda Kaustubha of Rādhādāmodara and Baladeva Vidyā Bhūṣaṇa
+* Chando'nuśāsana of Jayakīrti
+* Chando'nuśāsana of Hemachandra
+* Chandaśekhara
+* Chandomañjarī-Sañjīvanī
+* Chandoratnāvali
+* Chandoviciti of Jayadeva
+* Piṅgala Chandoviciti Bhāṣya of Yādava Prakāśa
+* Vṛttacandrodaya Virahāṅka
+* Vṛttamauktika of Candraśekhara
+
+Links: 
+* https://sa.wikisource.org/wiki/%E0%A4%9B%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%83
+* http://www.sanskritebooks.org/2009/12/vritta-ratnakara-of-kedara-bhatta-with-sanskrithindi-commentary/
+== Secondary works == 
+* Charles Philip Brown (1869), [https://archive.org/details/sanskritprosody00browgoog Sanskrit Prosody and Numerical Symbols Explained]
+* Edward Vernon Arnold (1905), [https://archive.org/stream/vedicmetreinitsh00arnouoft#page/n7/mode/2up Vedic Metre: In its historical development]
+* Louis H. Gray (1899), [https://archive.org/stream/jstor-592322/592322#page/n1/mode/2up The Metres of Bhartrihari] [http://www.jstor.org/stable/592322 JSTOR 592322]
+* Francis Johnson (1847), [http://books.google.co.in/books?id=ALBEAAAAcAAJ&pg=PA241#v=onepage&q&f=false A Scheme of all the metres occurring in the Hitopadeśa] in [https://archive.org/stream/hitopadeasanskr00johngoog#page/n397/mode/2up Hitopadeśa: The Sanskrit Text, with a Grammatical Analysis, Alphabetically Arranged...]
+
+* [[Chandovallari]]
+* [[The Princeton Encyclopedia of Poetry and Poetics: Indian Prosody]]
+
+== TODO/maybe ==
+Ānandajoti Bhikkhu has collected many resources related to prosody:
+* [http://www.ancient-buddhist-texts.net/Textual-Studies/TS-index.htm Indian Prosody: Texts and Studies] (main page; start here)
+* The first link there was also published as [http://www.indologica.com/index-volume26.asp an article here].
+* It includes links to more [http://www.ancient-buddhist-texts.net/Textual-Studies/Prosody-Articles/index.htm articles about Indian prosody]
+
+(Referred to in CPB)
+* Charles Philip Brown (1827), ''Andhra Geervana Chhandamu: The Prosody of the Telugu and Sanscrit Languages explained''. [https://archive.org/stream/AndhraGeervanaChhandamutheProsodyOfTeluguAndSanskrit/The_Prosody_of_the_Telugu_and_Sanscrit_L#page/n1/mode/2up archive.org], [http://books.google.co.in/books/about/The_Prosody_of_the_Telugu_and_Sanscrit_L.html?id=rftGAAAAcAAJ&redir_esc=y Google Books]
+* Charles Philip Brown (1837) (in the ''Asiatic Journal''), A Familiar Analysis of Sanscrit Prosody [http://books.google.co.in/books?id=nas3AQAAMAAJ&pg=PA153#v=onepage Part I], [http://books.google.co.in/books?id=nas3AQAAMAAJ&pg=PA241#v=onepage&q&f=false Part II], [http://books.google.co.in/books?id=zblFAAAAcAAJ&printsec=frontcover#v=onepage&q&f=false Published separately]
+* Wilson's grammar seems to have something, though with some elementary counting errors here and there: 
+** 1841, https://archive.org/stream/introductiontogr00wilsrich#page/414/mode/2up
+** 1847: https://archive.org/stream/anintroductiont06wilsgoog#page/n453/mode/2up
+* Colebrooke, Essays, vol II, pp. 57ff: https://archive.org/stream/miscellaneouses03colegoog#page/n72/mode/2up / https://archive.org/stream/miscellaneouses01cowegoog#page/n69/mode/2up
+* Yates: http://books.google.co.in/books?id=25NFAAAAcAAJ&pg=PA341#v=onepage&q&f=false
+* Weber (?? some German book.) pp. 371-377
