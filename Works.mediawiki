@@ -29,6 +29,7 @@ Less important works
 Links: 
 * https://sa.wikisource.org/wiki/%E0%A4%9B%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%83
 * http://www.sanskritebooks.org/2009/12/vritta-ratnakara-of-kedara-bhatta-with-sanskrithindi-commentary/
+* An (unreliable and partial) English translation of the Vṛttaratnākara is available at [https://books.google.com/books?id=TZNlAAAAcAAJ&pg=PA45] and [https://books.google.com/books?id=TZNlAAAAcAAJ&pg=PA91] and [https://books.google.com/books?id=TZNlAAAAcAAJ&pg=PA140]. Ends at Chapter 3 of 6. 
 == Secondary works == 
 * Charles Philip Brown (1869), [https://archive.org/details/sanskritprosody00browgoog Sanskrit Prosody and Numerical Symbols Explained]
 * Edward Vernon Arnold (1905), [https://archive.org/stream/vedicmetreinitsh00arnouoft#page/n7/mode/2up Vedic Metre: In its historical development]
