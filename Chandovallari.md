@@ -3,7 +3,7 @@ This is a nice book by Sampadananda Mishra published by the Sri Aurobindo Societ
 It lists a few of the popular metres (see [[Popular]]), and gives a few examples for each of them, mostly taken from popular stotra literature. In an appendix, it lists all the metres given by Gaṅgādāsa.
 
 == Lists ==
-p. 12 lists all (??!) {{sa|ardhasamavṛtta}}s:
+p. 12 lists all (??!) ''ardhasamavṛtta''s:
 # Upacitram
 # Vegavatī
 # Hariṇaplutā
@@ -21,14 +21,14 @@ p. 12 lists all (??!) {{sa|ardhasamavṛtta}}s:
 # Mañjusaurabham
 # Mākalbhāriṇī
 
-p. 13(?) lists all (??!) {{sa|viṣamavṛtta}}s:
+p. 13(?) lists all (??!) ''viṣamavṛtta''s:
 # Udgatā
 # Saurabhakam
 # Lalitam
 # Vaktram
 # Pathyāvaktram
 
-p. 13 lists nine varieties of {{sa|Āryā}}:
+p. 13 lists nine varieties of ''Āryā'':
 # Pathyā
 # Vipulā
 # Capalā
@@ -39,7 +39,7 @@ p. 13 lists nine varieties of {{sa|Āryā}}:
 # Udgīti
 # Āryāgīti
 
-p. 14 lists metres of the {{sa|jāti}} type, besides {{sa|Āryā}}:
+p. 14 lists metres of the ''jāti'' type, besides ''Āryā'':
 * Vaitālīya
 * Aupacchandasika
 * Pajjhaṭikā
