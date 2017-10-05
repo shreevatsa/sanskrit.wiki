@@ -1,0 +1,30 @@
+Some examples for some metres.
+
+== Śālinī ==
+<poem>
+mātā rāmo matpitā rāmacandraḥ
+svāmī rāmo matsakhā rāmacandraḥ /
+sarvasvaṃ me rāmacandro dayālur
+nānyaṃ jāne naiva jāne na jāne //
+</poem>
+
+<poem>
+no te gotraṃ nāpi janmāpi nākhyā
+no vā rūpaṃ naiva śīlaṃ na deśaḥ /
+...
+</poem>
+
+== Rathoddhatā ==
+<poem>
+yatra yatra raghunātha kīrtanaṃ ...
+</poem>
+
+<poem>
+kṣīra-sāgara-taraṅga-śīkarā...
+</poem>
+
+== Vaṃśasthavilam ==
+<poem>
+namāmi nārāyaṇapādapaṅkajam
+...
+</poem>
