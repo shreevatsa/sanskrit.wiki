@@ -1257,7 +1257,7 @@ In the Aryā metre and others of that class, five other feet are used, each cons
 
 इति सुल्हणविरचितायां सुकविहदयानन्दिन्याभिधानायां वृत्तरत्नाकरच्छंदोवृत्तौ मात्रावृत्ताध्यायो द्वितीयः समाप्तः ॥
 
-<span style="font-size:12.0pt&gt;&lt;br clear=all style=" always'=""> </span>
+
 
  
 
@@ -3310,7 +3310,7 @@ In the Aryā metre and others of that class, five other feet are used, each cons
 
 इति सुल्हणविरचितायां सुकविहृदयानन्दिन्यभिधानायां वृत्तरत्नाकरच्छंदोवृत्तौ अर्धसमवृत्ताध्यायः चतुर्थः ।
 
-<span style="font-size:12.0pt&gt;&lt;br clear=all style=" always'=""> </span>
+
 
 # पञ्चमोऽध्यायः
 
@@ -3566,7 +3566,7 @@ In the Aryā metre and others of that class, five other feet are used, each cons
 
  
 
-<span style="font-size:12.0pt&gt;&lt;br clear=all style=" always'=""> </span>
+
 
 # षष्ठोऽध्यायः
 
