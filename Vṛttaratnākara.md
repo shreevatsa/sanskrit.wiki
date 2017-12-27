@@ -9,8 +9,12 @@ English translation, followed by any prefatory remarks of the commentator, follo
 
 # प्रथमोऽध्यायः
 
+<table>
+<tr>
+<td>
 There lived one Pavvi, an excellent Brāhmaṇa versed in the Vedas and doctrinal works of the followers of Śiva. His son Kedāra, devoted to the worship of the feet of Mahādeva, having, for the happy completion of this work, saluted Sankara, together with Gauri and Ganeśa, the benefactor of this world, to whom both Brahmā and Vishnu pay homage, writes this treatise on metres entitled Vṛttaratnākara, which consists of definitions and illustrations (the definitions written in the measure of the metres defined).
-
+</td>
+<td>
 नमः सरस्वत्यै ।
 
 सश्रीकं प्रभया युतं रुचिरया प्रोद्भासितं गङ्गया
@@ -48,9 +52,13 @@ There lived one Pavvi, an excellent Brāhmaṇa versed in the Vedas and doctrina
  
 
 वेदानामर्था वेदार्थाः । शिवो देवता येषां तानि शैवानि शास्त्राणि । वेदार्थाश्च शैवशास्त्राणि च तानि जानातीति स तथोक्तः य **पव्येको** नाम **द्विजोत्तमोऽभूत्तस्य** पव्येकस्य **केदार**नामा शिवचरणाराधनपरः पुत्रोऽस्ति । **तेन** केदारेणेदं वक्ष्यमाणलक्षणं **छन्दः** **क्रियते** । **लक्ष्य**मुदाहरणं **लक्षणं** नियताक्षरमात्रागणरचना ताभ्यां **संयुतं** **लक्षलक्षणसंयुतम्‌** । किं नाम । **वृत्तरत्नाकरं** **नाम** । वृत्तानि श्रीप्रभृतीनि तान्येव रत्नानि तेषामाकर उत्पत्तिस्थानम्‌ । किमर्थं । **सुखसिद्धये** । सुखेन सिद्धिः सुखसिद्धिस्तस्यै सुखसिद्धये । केषाम्‌ । **बालानां** मन्दबुद्धीनाम्‌ । किंकृत्वा । **नत्वा** । कम्‌ । **शंकरं** महादेवम्‌ । कथंभूतम्‌ । **लोकशंकरं** लोकानां शं सुखं करोतीति लोकशंकरस्तम्‌ । पुनः कथंभूतम्‌ । **ब्रह्माच्युतार्चितं** विरंचिनारायणपूजितम्‌ । पुनः कथंभूतं । **गौरीविनायकोपेतं** गौरी च विनायकश्च गौरीविनायकौ ताभ्यां उपेतं संयुतम्‌ । किमर्थम्‌ । **सुखसंतानसिद्ध्यर्थम्‌** । सुखं परं ब्रह्मानन्दात्मकं संतानः पुत्रपौत्रादि तयोः सिद्धिः प्राप्तिस्तदर्थं सुखसंतानसिद्ध्यर्थम्‌ । **नत्वा** प्रणम्येति संबंधः । त्रिभिर्विशेषकम् ॥ १-३
-
+</td>
+</tr>
+<tr>
+<td>
 Those metres will be stated here which by Piṅgala and others have been divided into two classes, viz. according to the quantities and according to (the number of) letters.
-
+</td>
+<td>
 छन्दःशब्देन किमुच्यते इत्याह ।
 
 **पिङ्गलादिभिराचार्यैर्यदुक्तं लौकिकं द्विधा ।**
@@ -60,9 +68,13 @@ Those metres will be stated here which by Piṅgala and others have been divided
  
 
 **तदि**दं शास्त्रे **छन्दः** **कथ्यते** । **यत्पिंगलादिभिराचार्यैः** छन्दःशास्त्रप्रयोक्तृभि**रुक्त**मभिहितम्‌ । **लौकिकं** लोके भवं न वैदिकं । काव्यादिषु तस्यानुपयोगात्‌ । **द्विधा** द्विप्रकारम्‌ । कथमित्याशंकायां **मात्रावर्णविभेदेने**त्याह । मात्राभेदेन आर्यादि वर्णभेदेन श्रीप्रभृति वृत्तभेदेनेति ॥ ४
-
+</td>
+</tr>
+<tr>
+<td>
 Rules for one hundred and thirty-six kinds of metres will be clearly explained in six chapters of this work.
-
+</td>
+<td>
 अथ ग्रन्थसंख्यामाह ।
 
 **षडध्यायनिबद्धस्य छन्दसोऽस्य परिस्फुटम्‌ ।**
@@ -72,9 +84,13 @@ Rules for one hundred and thirty-six kinds of metres will be clearly explained i
  
 
 अधीयन्त इ**त्यध्याया**स्ते च वक्ष्यमाणलक्षणाः संज्ञाभिधानमात्रावृत्तसमवृत्तार्धसमवृत्तविषमवृत्तषट्प्रत्ययलक्षणाः **षडे**व षड्भि**र्निबद्धस्य** छन्दःशास्त्रस्य **प्रमाणं** संख्या **षट्त्रिंशदधिकं शतं विज्ञेयम्‌** ॥ ५
-
+</td>
+</tr>
+<tr>
+<td>
 Entire (poetical) speech (both Prakrit and Sanskrit) is pervaded by the ten letters म (ma), य (ya), र (ra), स (sa), त (ta), ज (ja), भ (bha), न (na), ग (ga) and ल (la), as the three worlds are pervaded by Vishnu.
-
+</td>
+<td>
 अथ गणनामाह ।
 
 **म्यरस्तजभ्नगैर्लान्तैरेभिर्दशभिरक्षरैः ।**
@@ -84,7 +100,10 @@ Entire (poetical) speech (both Prakrit and Sanskrit) is pervaded by the ten lett
  
 
 ‘**‘गल’ इति प्रथमाक्षरग्रहणमात्रेण गुरुलघुशब्दयोर्ग्रहणमि**’त्याम्नायः । **एभि**र्मयरसतजभनलगै**र्दशभिरक्षरैः** । **समस्त**मपि शब्दब्रह्म **व्याप्तम्‌** । किमिव । **त्रैलोक्यमिव** । केन । भवगता नारायणेन । ६
-
+</td>
+</tr>
+<tr>
+<td>
 That foot of three letters is called म (ma-gana) all of whose letters are long.
 
 That is य (ya-gana) whose first letter is short (and the remaining two letters long).
@@ -102,7 +121,8 @@ That is भ (bha-gana) whose first is long (and the two last short).
 That is न (na-gana) all of whose three letters are short.
 
 These are the feet, (used in Sanskrit metres) eight in number, each consisting of three letters. 
-
+</td>
+<td>
 एतेषां प्रत्येकं लक्षणमाह ।
 
 **सर्वगुर्मो मुखान्तर्लौ यरावंतगलौ सतौ ।**
@@ -110,11 +130,15 @@ These are the feet, (used in Sanskrit metres) eight in number, each consisting o
 **ग्मध्याद्यौ ज्भौ त्रिलो नोऽष्टौ भवन्त्यत्र गणास्त्रिकाः ॥ ७**
 
 अस्मिन्‌ छन्दःशास्त्रे सर्वे गुरवो यस्यासौ **सर्वगुर्मो** मगणो यथा (ऽऽऽ) । **मुखान्तर्लौ यरौ** मुखमादि अंतर्मध्यं आदौ मध्ये लघू ययोस्तौ मुखान्तर्लौ यगणरगणौ (।ऽऽ, ऽ।ऽ) । **अंतगलौ सतौ** । अंते अवसाने गुरुलघू ययोस्तौ सगणतगणौ यथा (।।ऽ, ऽऽ।) । **ग्मध्याद्यौ ज्भौ** । गुरु मध्ये आदौ ययोस्तौ जगणभगणौ यथा (।ऽ।, ऽ।।) । **त्रिलो नः** । त्रिलघुर्नगणो यथा (।।।) । एते मयरसतजभना**ऽष्टौ गणा भवन्ति** वर्णवृत्तगणा भवन्तीत्यर्थः । मात्रागणानां वक्ष्यमाणसूत्रे विधानात्‌ । चतुर्गुर्वादीनामपि गणादिसंज्ञा मा भूदित्याशंक्य नियमन्नाह । **त्रिका** इति त्रयः परिमाणं येषां ते त्रिका इति । ७
-
+</td>
+</tr>
+<tr>
+<td>
 In the Aryā metre and others of that class, five other feet are used, each consisting (not of three letters as mentioned before but) of four Mātrās or syllabic instants. 
 
-Elach of these (latter) either consists of (two) letters both of which have long vowel Sounds(a long vowel sound being equal to two short ones); or of four letters all of which have short vowel sounds; or of three letters whose first has a long sound (and the others are short) ; or whose second has a long sound (and the others are short); or whose last has a long sound (and the preceding ones short).
-
+Each of these (latter) either consists of (two) letters both of which have long vowel sounds (a long vowel sound being equal to two short ones); or of four letters all of which have short vowel sounds; or of three letters whose first has a long sound (and the others are short) ; or whose second has a long sound (and the others are short); or whose last has a long sound (and the preceding ones short).
+</td>
+<td>
 अथ मात्रागणानाह ।
 
 **ज्ञेयाः सर्वान्तमध्यादिगुरवोऽत्र चतुःकलाः ।**
@@ -122,10 +146,13 @@ Elach of these (latter) either consists of (two) letters both of which have long
 **गणाश्चतुर्लघूपेताः पंचार्यादिषु संस्थिताः ॥ ८**
 
 **आर्या**प्रभृतिषु मात्रावृत्तेषु **चतुःकला** **पञ्च गणा** ज्ञातव्याः । कथम्‌ । **सर्वादिमध्यांतगुरवः** सर्वे च ते आदिश्च मध्यं च अन्तश्च सर्वादिमध्यांतास्तेषु गुरवो येषां ते सर्वादिमध्यान्तगुरवः । **चतुर्भिर्लघुभिरुपेताः** सहिता वेदितव्याः । ८
-
+</td>
+</tr>
+<tr>
+<td>
 A letter with an anusvāra or visarga, a long vowel, or a letter which immediately precedes a compound letter, is long. Also a letter is optionally long at the end of a pāda (the fourth part of a sloka). A long vowel sound is denoted by the letter ग (ga) or a crooked line; and a short sound is denoted by the letter ल (la) or by a perpendicular line.
- 
-
+</td>
+<td>
 गुरुलघुपरिज्ञानार्थमाह ।
 
 **सानुस्वारो विसर्गान्तो दीर्घो युक्तपरश्च यः ।**
@@ -145,9 +172,13 @@ A letter with an anusvāra or visarga, a long vowel, or a letter which immediate
 ‘श्रियः पतिः श्रीमति शासितुं जगज्जगन्निवासो वसुदेवसद्मनि’ इत्यादि दृष्टव्यम्‌ ।
 
 स च प्रस्तारे **वक्रः** स्थाप्य लघुलक्षणमाह । **ज्ञेयोऽन्यो मातृको लृजुः** । अनुस्वरादिरहितो अन्यो मातृको एकमात्रो वर्णो लघुर्भवति । स च प्रस्तारे ऋजुः सरलः । ९
-
+</td>
+</tr>
+<tr>
+<td>
 A compound letter in the beginning of a *pada* is called *krama*. A long letter preceding a *krama* is some times considered short.
-
+</td>
+<td>
 युक्तपराश्च य इत्यनेन प्राप्ते गुरुत्वे अपवादमाह ।
 
 **पदादाविह वर्णस्य संयोगः क्रमसंज्ञिकः ।**
@@ -155,8 +186,9 @@ A compound letter in the beginning of a *pada* is called *krama*. A long letter 
 **पुरःस्थितेन तेन स्याल्लघुताऽपि क्वचिद्गुरोः ॥ १०**
 
 विभक्त्यंतं **पदं** तस्य पदस्यादौ वर्तमानो यो **वर्ण**स्तस्य **संयोगः** । स इह शास्त्रे **क्रमसंज्ञो** ज्ञेयः । **तेन** क्रमेण पुरोवर्तिना प्राक्पदांते वर्तमानस्य  प्राप्त**गुरु**भाव**स्यापि** **लघुता** स्यात्‌ । **क्वचिल्ल**क्षानुरोधेन । ननु क एषः **क्रमो** नाम **संयोग** उच्यते । पूर्वाचार्याणां पिंगलनागप्रभृतीनां कालिदासादीनां च कवीनां समयः परिगृहीतः । संयोगः क्रमसंयोगः । १०
-
- 
+</td>
+</tr>
+</table>
 
 तत्र **ग्रसंयोगेन** **यथा** । इदमस्योदाहरणम्‌ ।
 
