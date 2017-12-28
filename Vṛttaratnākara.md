@@ -11,7 +11,7 @@ English translation, followed by any prefatory remarks of the commentator, follo
 
 <table>
 <tr>
-<td>
+<td rowspan=3>
 There lived one Pavvi, an excellent Brāhmaṇa versed in the Vedas and doctrinal works of the followers of Śiva. His son Kedāra, devoted to the worship of the feet of Mahādeva, having, for the happy completion of this work, saluted Sankara, together with Gauri and Ganeśa, the benefactor of this world, to whom both Brahmā and Vishnu pay homage, writes this treatise on metres entitled Vṛttaratnākara, which consists of definitions and illustrations (the definitions written in the measure of the metres defined).
 </td>
 <td>
@@ -36,6 +36,10 @@ There lived one Pavvi, an excellent Brāhmaṇa versed in the Vedas and doctrina
  
 
 शास्त्रारंभे शास्त्रकार इष्टाधिकृतदेवतानमस्कारपूर्वकशास्त्रसंबंधप्रयोजनं श्लोकत्रयेणाह ।
+</td>
+</tr>
+<tr>
+<td>
 
 **सुखसंतानसिद्ध्यर्थं नत्वा ब्रह्माच्युतार्चितम्‌ ।**
 
@@ -48,8 +52,10 @@ There lived one Pavvi, an excellent Brāhmaṇa versed in the Vedas and doctrina
 **तेनेदं क्रियते छन्दो लक्षलक्षणसंयुतम्‌ ।**
 
 **वृत्तरत्नाकरं नाम बालानां सुखबुद्धये ॥ ३**
-
- 
+</td>
+</tr>
+<tr>
+<td> 
 
 वेदानामर्था वेदार्थाः । शिवो देवता येषां तानि शैवानि शास्त्राणि । वेदार्थाश्च शैवशास्त्राणि च तानि जानातीति स तथोक्तः य **पव्येको** नाम **द्विजोत्तमोऽभूत्तस्य** पव्येकस्य **केदार**नामा शिवचरणाराधनपरः पुत्रोऽस्ति । **तेन** केदारेणेदं वक्ष्यमाणलक्षणं **छन्दः** **क्रियते** । **लक्ष्य**मुदाहरणं **लक्षणं** नियताक्षरमात्रागणरचना ताभ्यां **संयुतं** **लक्षलक्षणसंयुतम्‌** । किं नाम । **वृत्तरत्नाकरं** **नाम** । वृत्तानि श्रीप्रभृतीनि तान्येव रत्नानि तेषामाकर उत्पत्तिस्थानम्‌ । किमर्थं । **सुखसिद्धये** । सुखेन सिद्धिः सुखसिद्धिस्तस्यै सुखसिद्धये । केषाम्‌ । **बालानां** मन्दबुद्धीनाम्‌ । किंकृत्वा । **नत्वा** । कम्‌ । **शंकरं** महादेवम्‌ । कथंभूतम्‌ । **लोकशंकरं** लोकानां शं सुखं करोतीति लोकशंकरस्तम्‌ । पुनः कथंभूतम्‌ । **ब्रह्माच्युतार्चितं** विरंचिनारायणपूजितम्‌ । पुनः कथंभूतं । **गौरीविनायकोपेतं** गौरी च विनायकश्च गौरीविनायकौ ताभ्यां उपेतं संयुतम्‌ । किमर्थम्‌ । **सुखसंतानसिद्ध्यर्थम्‌** । सुखं परं ब्रह्मानन्दात्मकं संतानः पुत्रपौत्रादि तयोः सिद्धिः प्राप्तिस्तदर्थं सुखसंतानसिद्ध्यर्थम्‌ । **नत्वा** प्रणम्येति संबंधः । त्रिभिर्विशेषकम् ॥ १-३
 </td>
@@ -176,7 +182,9 @@ A letter with an anusvāra or visarga, a long vowel, or a letter which immediate
 </tr>
 <tr>
 <td>
+
 A compound letter in the beginning of a *pada* is called *krama*. A long letter preceding a *krama* is some times considered short.
+
 </td>
 <td>
 युक्तपराश्च य इत्यनेन प्राप्ते गुरुत्वे अपवादमाह ।
