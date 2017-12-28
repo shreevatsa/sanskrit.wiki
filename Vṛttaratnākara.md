@@ -2,14 +2,16 @@ The Vṛttaratnākara is a much-quoted work on Sanskrit prosody, written by Ked�
 
 Sources for the stuff below:
 
-* Sanskrit text and Sulhaṇa's commentary: https://groups.google.com/d/msg/sanskrit-programmers/8jhfDaawkWI/Hkx28hPIBRsJ (thanks to Dr. Dhaval Patel)
+* Sanskrit text
+  * With Sulhaṇa's commentary: https://groups.google.com/d/msg/sanskrit-programmers/8jhfDaawkWI/Hkx28hPIBRsJ (thanks to Dr. Dhaval Patel)
+  * With Nārayaṇabhaṭṭa's commentary: https://archive.org/stream/in.ernet.dli.2015.408008/2015.408008.The-Vrttaratnakara#page/n13/mode/2up (Chaukhamba, I'm using a physical version of this) (commentary dated [by Velankar](https://archive.org/stream/in.ernet.dli.2015.318664/2015.318664.Jayadaman#page/n53/mode/2up) to Śaka 1602 ≈ 1680.)
+  * Another commentary: https://archive.org/stream/VrittaRatnakaraKedaraBhattaSktHindi1942/Vritta%20Ratnakara%20-%20Kedara%20Bhatta%20-%20Skt%20Hindi%201942#page/n7/mode/2up
+  * With variants etc.: https://www.ancient-buddhist-texts.net/Textual-Studies/Vrttaratnakara/index.htm
 * (Partial) English translation: https://books.google.com/books?id=TZNlAAAAcAAJ&pg=PA45 https://books.google.com/books?id=TZNlAAAAcAAJ&pg=PA91 https://books.google.com/books?id=TZNlAAAAcAAJ&pg=PA140
-* Text with variants etc.: https://www.ancient-buddhist-texts.net/Textual-Studies/Vrttaratnakara/index.htm
-* Text with commentaries: https://archive.org/stream/in.ernet.dli.2015.408008/2015.408008.The-Vrttaratnakara#page/n13/mode/2up (Chaukhamba, I'm using a physical version of this), https://archive.org/stream/VrittaRatnakaraKedaraBhattaSktHindi1942/Vritta%20Ratnakara%20-%20Kedara%20Bhatta%20-%20Skt%20Hindi%201942#page/n7/mode/2up
 
 Format below:
 
-* On left, English translation
+* On left, English translation, and any insights from reading commentaries
 * On right, any prefatory remarks of the commentator (Sulhaṇa), followed by the verse of Kedārabhaṭṭa, followed by the commentary.
 
 # प्रथमोऽध्यायः
@@ -17,6 +19,9 @@ Format below:
 <table>
 <tr>
 <td rowspan=3>
+
+[About the author and work]
+
 There lived one Pavvi, an excellent Brāhmaṇa versed in the Vedas and doctrinal works of the followers of Śiva. His son Kedāra, devoted to the worship of the feet of Mahādeva, having, for the happy completion of this work, saluted Sankara, together with Gauri and Ganeśa, the benefactor of this world, to whom both Brahmā and Vishnu pay homage, writes this treatise on metres entitled Vṛttaratnākara, which consists of definitions and illustrations (the definitions written in the measure of the metres defined).
 </td>
 <td>
@@ -57,7 +62,16 @@ There lived one Pavvi, an excellent Brāhmaṇa versed in the Vedas and doctrina
 </tr>
 <tr>
 <td rowspan=3>
+
+[mātrā- and varṇa- classification]
+
 Those metres will be stated here which by Piṅgala and others have been divided into two classes, viz. according to the quantities and according to (the number of) letters.
+
+[Nārāyaṇabhaṭṭa points out other classifications, adopted by others:
+
+1. mātrācchandaḥ and gaṇacchandaḥ (instead, this work incorporates gaṇacchandaḥ under varṇacchandas)
+2. gaṇacchandas (*āryā* etc), mātrācchandas (*vaitālīyā* etc), akṣarachandas (samānyādi?)
+
 </td>
 <td>
 छन्दःशब्देन किमुच्यते इत्याह ।
@@ -78,17 +92,27 @@ Those metres will be stated here which by Piṅgala and others have been divided
 </td>
 </tr>
 <tr>
-<td>
-Rules for one hundred and thirty-six kinds of metres will be clearly explained in six chapters of this work.
+<td rowspan=3>
+
+~~Rules for one hundred and thirty-six kinds of metres will be clearly explained in six chapters of this work.~~
+
+This work, containing six chapters, explains metres clearly. Its size is 136 [ślokas, i.e. the work contains about 136×32 syllables].
 </td>
 <td>
+
 अथ ग्रन्थसंख्यामाह ।
+</td>
+</tr>
+<tr>
+<td>
 
-**षडध्यायनिबद्धस्य छन्दसोऽस्य परिस्फुटम्‌ ।**
-
+**षडध्यायनिबद्धस्य छन्दसोऽस्य परिस्फुटम्‌ ।**  
 **प्रमाणमपि विज्ञेयं षट्त्रिंशदधिकं शतम्‌ ॥ ५**
 
- 
+</td>
+</tr>
+<tr>
+<td>
 
 अधीयन्त इ**त्यध्याया**स्ते च वक्ष्यमाणलक्षणाः संज्ञाभिधानमात्रावृत्तसमवृत्तार्धसमवृत्तविषमवृत्तषट्प्रत्ययलक्षणाः **षडे**व षड्भि**र्निबद्धस्य** छन्दःशास्त्रस्य **प्रमाणं** संख्या **षट्त्रिंशदधिकं शतं विज्ञेयम्‌** ॥ ५
 </td>
