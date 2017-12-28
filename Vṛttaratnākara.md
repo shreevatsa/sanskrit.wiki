@@ -2,10 +2,15 @@ The Vṛttaratnākara is a much-quoted work on Sanskrit prosody, written by Ked�
 
 Sources for the stuff below:
 
-* Sanskrit text and Sulhaṇa's commentary: https://groups.google.com/d/msg/sanskrit-programmers/8jhfDaawkWI/Hkx28hPIBRsJ 
+* Sanskrit text and Sulhaṇa's commentary: https://groups.google.com/d/msg/sanskrit-programmers/8jhfDaawkWI/Hkx28hPIBRsJ (thanks to Dr. Dhaval Patel)
 * (Partial) English translation: https://books.google.com/books?id=TZNlAAAAcAAJ&pg=PA45 https://books.google.com/books?id=TZNlAAAAcAAJ&pg=PA91 https://books.google.com/books?id=TZNlAAAAcAAJ&pg=PA140
+* Text with variants etc.: https://www.ancient-buddhist-texts.net/Textual-Studies/Vrttaratnakara/index.htm
+* Text with commentaries: https://archive.org/stream/in.ernet.dli.2015.408008/2015.408008.The-Vrttaratnakara#page/n13/mode/2up (Chaukhamba, I'm using a physical version of this), https://archive.org/stream/VrittaRatnakaraKedaraBhattaSktHindi1942/Vritta%20Ratnakara%20-%20Kedara%20Bhatta%20-%20Skt%20Hindi%201942#page/n7/mode/2up
 
-English translation, followed by any prefatory remarks of the commentator, followed by the verse of Kedārabhaṭṭa, followed by the commentary.
+Format below:
+
+* On left, English translation
+* On right, any prefatory remarks of the commentator (Sulhaṇa), followed by the verse of Kedārabhaṭṭa, followed by the commentary.
 
 # प्रथमोऽध्यायः
 
@@ -15,25 +20,18 @@ English translation, followed by any prefatory remarks of the commentator, follo
 There lived one Pavvi, an excellent Brāhmaṇa versed in the Vedas and doctrinal works of the followers of Śiva. His son Kedāra, devoted to the worship of the feet of Mahādeva, having, for the happy completion of this work, saluted Sankara, together with Gauri and Ganeśa, the benefactor of this world, to whom both Brahmā and Vishnu pay homage, writes this treatise on metres entitled Vṛttaratnākara, which consists of definitions and illustrations (the definitions written in the measure of the metres defined).
 </td>
 <td>
+
 नमः सरस्वत्यै ।
 
-सश्रीकं प्रभया युतं रुचिरया प्रोद्भासितं गङ्गया
-
-नानावक्त्रविराजितं शशिकलापीडोच्छ्रयाऽलङ्कृतम्‌ ।
-
-आर्योपेतमुपस्थिताखिलगणस्रक्पूजितं सर्वदा
-
+सश्रीकं प्रभया युतं रुचिरया प्रोद्भासितं गङ्गया  
+नानावक्त्रविराजितं शशिकलापीडोच्छ्रयाऽलङ्कृतम्‌ ।  
+आर्योपेतमुपस्थिताखिलगणस्रक्पूजितं सर्वदा  
 छंदःशास्त्रमिवेश्वरस्य जयति त्रैलोक्यवंद्यं वपुः ॥ १
 
-कृष्णात्रेयस्य गोत्रे समजनि पुरा दाक्षिणात्याग्रणीर्यो
-
-वेलादित्याभिधानः सुकविरभवद्भास्वरस्तस्य सूनुः ।
-
-तत्पुत्रः सुल्हणाख्यः सुललितपदां वृत्तरत्नाकराख्य-
-
+कृष्णात्रेयस्य गोत्रे समजनि पुरा दाक्षिणात्याग्रणीर्यो  
+वेलादित्याभिधानः सुकविरभवद्भास्वरस्तस्य सूनुः ।  
+तत्पुत्रः सुल्हणाख्यः सुललितपदां वृत्तरत्नाकराख्य-  
 छंदोवृत्तिं स चक्रे सुकविहृदयानंदनीनामधेयाम्‌ ॥ २
-
- 
 
 शास्त्रारंभे शास्त्रकार इष्टाधिकृतदेवतानमस्कारपूर्वकशास्त्रसंबंधप्रयोजनं श्लोकत्रयेणाह ।
 </td>
@@ -41,16 +39,13 @@ There lived one Pavvi, an excellent Brāhmaṇa versed in the Vedas and doctrina
 <tr>
 <td>
 
-**सुखसंतानसिद्ध्यर्थं नत्वा ब्रह्माच्युतार्चितम्‌ ।**
-
+**सुखसंतानसिद्ध्यर्थं नत्वा ब्रह्माच्युतार्चितम्‌ ।**  
 **गौरीविनायकोपेतं शंकरं लोकशंकरम् ॥ १**
 
-**वेदार्थशैवशास्त्रज्ञः पव्येकोऽभूद्द्विजोत्तमः ।**
-
+**वेदार्थशैवशास्त्रज्ञः पव्येकोऽभूद्द्विजोत्तमः ।**  
 **तस्य पुत्रोऽस्ति केदारः शिवपादार्चने रतः ॥ २**
 
-**तेनेदं क्रियते छन्दो लक्षलक्षणसंयुतम्‌ ।**
-
+**तेनेदं क्रियते छन्दो लक्षलक्षणसंयुतम्‌ ।**  
 **वृत्तरत्नाकरं नाम बालानां सुखबुद्धये ॥ ३**
 </td>
 </tr>
@@ -61,19 +56,25 @@ There lived one Pavvi, an excellent Brāhmaṇa versed in the Vedas and doctrina
 </td>
 </tr>
 <tr>
-<td>
+<td rowspan=3>
 Those metres will be stated here which by Piṅgala and others have been divided into two classes, viz. according to the quantities and according to (the number of) letters.
 </td>
 <td>
 छन्दःशब्देन किमुच्यते इत्याह ।
+</td>
+</tr>
+<tr>
+<td>
 
-**पिङ्गलादिभिराचार्यैर्यदुक्तं लौकिकं द्विधा ।**
-
+**पिङ्गलादिभिराचार्यैर्यदुक्तं लौकिकं द्विधा ।**  
 **मात्रावर्णविभेदेन छन्दस्तदिह कथ्यते ॥ ४**
-
- 
+</td>
+</tr>
+<tr>
+<td>
 
 **तदि**दं शास्त्रे **छन्दः** **कथ्यते** । **यत्पिंगलादिभिराचार्यैः** छन्दःशास्त्रप्रयोक्तृभि**रुक्त**मभिहितम्‌ । **लौकिकं** लोके भवं न वैदिकं । काव्यादिषु तस्यानुपयोगात्‌ । **द्विधा** द्विप्रकारम्‌ । कथमित्याशंकायां **मात्रावर्णविभेदेने**त्याह । मात्राभेदेन आर्यादि वर्णभेदेन श्रीप्रभृति वृत्तभेदेनेति ॥ ४
+
 </td>
 </tr>
 <tr>
