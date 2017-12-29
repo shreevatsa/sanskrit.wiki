@@ -1,4 +1,6 @@
-The Vṛttaratnākara is a much-quoted work on Sanskrit prosody, written by Kedārabhaṭṭa (in the 15th century?).
+The Vṛttaratnākara is a much-quoted work on Sanskrit prosody, written by Kedārabhaṭṭa (in the 15th century?). 
+
+Although it isn't the best work, especially on mātrā metres (see remarks by Velankar and by [Hahn](https://www.academia.edu/6353023/Michael_Hahn_A_brief_introduction_into_the_Indian_metrical_system_for_the_use_of_students_)), its popularity makes it a good starting point.
 
 Sources for the stuff below:
 
@@ -70,7 +72,9 @@ Those metres will be stated here which by Piṅgala and others have been divided
 [Nārāyaṇabhaṭṭa points out other classifications, adopted by others:
 
 1. mātrācchandaḥ and gaṇacchandaḥ (instead, this work incorporates gaṇacchandaḥ under varṇacchandas)
-2. gaṇacchandas (*āryā* etc), mātrācchandas (*vaitālīyā* etc), akṣarachandas (samānyādi?)
+2. gaṇacchandas (*āryā* etc), mātrācchandas (*vaitālīyā* etc), akṣarachandas (*samānī* etc — see Piṅgala)
+
+For Vedic metres, one may just count syllables (Gāyatrī, Triṣṭubh, etc). But those are excluded here (note “लौकिकं”).
 
 </td>
 <td>
